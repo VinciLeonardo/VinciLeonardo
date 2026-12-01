@@ -4,8 +4,6 @@
 
 I'm Software Developer
 
-<img src="https://66.media.tumblr.com/ec91d01e032655ead88cb109ed646b8e/tumblr_pz5xlpm2wT1tgo74ho1_640.gif" width="400px" align="right" />
-
 </div>
 
 ### About me
